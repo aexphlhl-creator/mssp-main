@@ -1,0 +1,49 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: msp-portal
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5434/msp_portal}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASS:localpassword123}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        # Tenant isolation strategy is handled via @TenantId on entities
+        # which automatically applies to all queries.
+        tenant_identifier_resolver: com.mspportal.common.tenant.CurrentTenantIdentifierResolverImpl
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    baseline-version: "0"
+  task:
+    scheduling:
+      pool:
+        size: 3 # docs/THIET_KE_METRIC_1_PHUT.md §9: the cleanup jobs never wait for the minute's sync
+
+msp:
+  credentials:
+    key: ${MSP_CREDENTIALS_KEY:} # Base64 of 32 random bytes (openssl rand -base64 32); required, the backend does not start without it
+  backup:
+    commvault:
+      # Cron for the scheduled Commvault backup sync (jobs + storage). Default: every hour at :00.
+      # Set to a 6-field Spring cron expression: seconds minutes hours day-of-month month day-of-week.
+      sync-cron: "0 0 * * * *"
+      sync-jobs: true      # set false to disable scheduled job sync without changing the cron
+      sync-storage: true   # set false to disable scheduled storage sync without changing the cron
+      sync-alerts: false   # set true to enable scheduled alert sync; default false
+
+logging:
+  level:
+    root: INFO
+    com.mspportal: DEBUG
+    org.hibernate.SQL: DEBUG
+

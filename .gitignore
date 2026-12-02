@@ -1,0 +1,26 @@
+# Kết quả build — tạo lại bằng Maven / npm run build
+target/
+*.class
+frontend/dist/
+
+# Thư viện tải về — tạo lại bằng npm install
+node_modules/
+
+# Cấu hình riêng trên từng máy (IDE, Claude)
+.idea/
+*.iml
+.claude/worktrees/
+.claude/settings.local.json
+
+# Thư mục IntelliJ tạo nhầm khi mở sai cấp thư mục
+/MSSP_V2/
+
+# Log và biến môi trường
+*.log
+.env
+backend/local/
+
+# Tài liệu làm việc: chỉ giữ trên máy, không đưa lên git
+docs/HUONG_DAN_CODEBASE.md
+docs/DANH_SACH_TEST_CASE.md
+docs/THIET_KE_METRIC_1_PHUT.md

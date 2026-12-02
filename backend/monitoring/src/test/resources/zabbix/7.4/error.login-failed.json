@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "error": {
+    "code": -32500,
+    "message": "Application error.",
+    "data": "Incorrect user name or password or account is temporarily blocked."
+  },
+  "id": 1
+}

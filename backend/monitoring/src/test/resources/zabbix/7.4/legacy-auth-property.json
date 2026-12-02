@@ -1,0 +1,9 @@
+{
+  "jsonrpc": "2.0",
+  "error": {
+    "code": -32600,
+    "message": "Invalid request.",
+    "data": "Invalid parameter \"/\": unexpected parameter \"auth\"."
+  },
+  "id": 1
+}

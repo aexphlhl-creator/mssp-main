@@ -1,0 +1,39 @@
+{
+  "jsonrpc": "2.0",
+  "result": [
+    {
+      "eventid": "41",
+      "objectid": "25286",
+      "clock": "1792050641",
+      "name": "Linux: Zabbix agent is not available (for 3m)",
+      "severity": "3",
+      "acknowledged": "0",
+      "r_eventid": "0",
+      "r_clock": "0",
+      "suppressed": "0"
+    },
+    {
+      "eventid": "25",
+      "objectid": "25303",
+      "clock": "1792050593",
+      "name": "Lab test value is too high",
+      "severity": "4",
+      "acknowledged": "0",
+      "r_eventid": "0",
+      "r_clock": "0",
+      "suppressed": "0"
+    },
+    {
+      "eventid": "24",
+      "objectid": "25302",
+      "clock": "1792050593",
+      "name": "Lab test value is elevated",
+      "severity": "2",
+      "acknowledged": "0",
+      "r_eventid": "0",
+      "r_clock": "0",
+      "suppressed": "0"
+    }
+  ],
+  "id": 1
+}

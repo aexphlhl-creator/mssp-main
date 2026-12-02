@@ -1,0 +1,30 @@
+app:
+  jwt:
+    secret: test-only-signing-key-that-is-at-least-32-bytes-long
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    open-in-view: false
+    database-platform: org.hibernate.dialect.H2Dialect
+    properties:
+      hibernate:
+        tenant_identifier_resolver: com.mspportal.common.tenant.CurrentTenantIdentifierResolverImpl
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+
+    show-sql: true
+msp:
+  credentials:
+    key: MW0xB2NKymmDDlq2mASOCcm7lcpKL3wAsRbNp20E6rE= # test-only key
+  monitoring:
+    sync-cron: "-" # tests trigger syncs themselves; no cron
+    sync-interval-ms: 20000 # C of the run deadlines: host step 5 s, alerts + phase 1 12 s, run 17 s (deadline tests wait for them)
+logging:
+  level:
+    org.hibernate.SQL: DEBUG

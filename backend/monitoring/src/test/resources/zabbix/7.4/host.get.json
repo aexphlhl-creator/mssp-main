@@ -1,0 +1,66 @@
+{
+  "jsonrpc": "2.0",
+  "result": [
+    {
+      "hostid": "10780",
+      "host": "lab-agent-1",
+      "name": "lab-agent-1",
+      "status": "0",
+      "maintenance_status": "0",
+      "active_available": "1",
+      "interfaces": [
+        {
+          "interfaceid": "81",
+          "ip": "",
+          "dns": "lab-agent-1",
+          "useip": "0",
+          "type": "1",
+          "main": "1",
+          "available": "1",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "hostid": "10781",
+      "host": "lab-agent-2",
+      "name": "lab-agent-2",
+      "status": "0",
+      "maintenance_status": "0",
+      "active_available": "1",
+      "interfaces": [
+        {
+          "interfaceid": "82",
+          "ip": "",
+          "dns": "lab-agent-2",
+          "useip": "0",
+          "type": "1",
+          "main": "1",
+          "available": "1",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "hostid": "10782",
+      "host": "lab-offline-host",
+      "name": "lab-offline-host",
+      "status": "0",
+      "maintenance_status": "0",
+      "active_available": "0",
+      "interfaces": [
+        {
+          "interfaceid": "83",
+          "ip": "",
+          "dns": "lab-offline-host",
+          "useip": "0",
+          "type": "1",
+          "main": "1",
+          "available": "2",
+          "error": "Get value from agent failed: Cannot resolve address: Timeout while contacting DNS servers"
+        }
+      ]
+    }
+  ],
+  "id": 1
+}

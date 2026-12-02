@@ -1,0 +1,30 @@
+{
+  "jsonrpc": "2.0",
+  "result": [
+    {
+      "triggerid": "25286",
+      "hosts": [
+        {
+          "hostid": "10685"
+        }
+      ]
+    },
+    {
+      "triggerid": "25302",
+      "hosts": [
+        {
+          "hostid": "10683"
+        }
+      ]
+    },
+    {
+      "triggerid": "25303",
+      "hosts": [
+        {
+          "hostid": "10683"
+        }
+      ]
+    }
+  ],
+  "id": 1
+}
